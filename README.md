@@ -1,8 +1,8 @@
 # SimpleMath-Flask
 
-<img src="https://files.ieeevit.org/Hacktoberfest-23/Simple%20Math.png" alt="README Banner"/>
+<img src="simplemath.png" alt="README Banner"/>
 
-# Hacktoberfest, 2023 with IEEE-VIT Student Branch
+# Hacktoberfest, 2024 with IEEE-VIT Student Branch
 
 SimpleMath-Flask is a Flask app that does math for you. This repository was created to help developers get started with Open Source during [Hacktoberfest](https://hacktoberfest.com/)
 > NOTE: Check out `issues` labelled as `Hacktoberfest` and start contributing!
