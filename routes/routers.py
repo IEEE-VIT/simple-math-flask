@@ -15,7 +15,7 @@ def add():
     return AddViews.add_two_numbers()
 
 
-@router.route("multiply", methods=["POST"])
+@router.route("/multiply", methods=["POST"])
 def multiply():
     return MultiplyViews.multiply_two_numbers()
 

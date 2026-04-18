@@ -30,14 +30,14 @@ For windows users: `source .venv/Scripts/activate`
 
 It should download and setup the dependencies and you're good to go! :)
 
-4. All the routes are setup inside `routes/routes.py`. Most of your code should go there.
+4. All the routes are setup inside `routes/routers.py`. Most of your code should go there.
 
 5. To start the project, simply run the following command:
 ```bash
  python app.py
 ```
 
-6. All the unit tests are located inside `test/test_app.py`. All the tests should go there.
+6. All the unit tests are located inside `tests/test_app.py`. All the tests should go there.
 
 7. To run the test suite, execute the following command:
 ```bash
@@ -45,8 +45,8 @@ It should download and setup the dependencies and you're good to go! :)
 ```
 
 ## Contributing
-To start contributing, check out [CONTRIBUTING.md](https://github.com/mayankshah1607/SimpleMath-NodeJS/blob/master/CONTRIBUTING.md). New contributors are always welcome to support this project. Check out issues labelled as `Hacktoberfest` if you are up for some grabs! :)
+To start contributing, check out [CONTRIBUTING.md](https://github.com/IEEE-VIT/simple-math-flask/blob/master/CONTRIBUTING.md). New contributors are always welcome to support this project. Check out issues labelled as `Hacktoberfest` if you are up for some grabs! :)
 
 ## License
-This project is licensed under [MIT](https://github.com/IEEE-VIT/SimpleMath-NodeJS/blob/master/LICENSE)
+This project is licensed under [MIT](https://github.com/IEEE-VIT/simple-math-flask/blob/master/LICENSE)
 
